@@ -1,4 +1,4 @@
-# light-mep-clash-check
+# MEP Clashes (light-mep-clash-check skill)
 
 A Claude skill (plugin) that finds clashes between ceiling light fixtures and the MEP services above the false ceiling (ducts, PPR, CDP condensate, FCU/IDU, copper refrigerant, drainage). It works from a folder of lighting datasheets plus MEP, RCP and architectural drawings, marks each clash on a copy of the drawing and proposes a solution.
 
